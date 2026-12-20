@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Every Dashboard Is Beautiful to Its Parent"
+date:   2026-12-20
 categories: [AI, Analytics]
 tags: [ikea-effect, dashboards, stakeholder-management, ai-workflow]
 description: "When anyone can build a prototype in ten minutes, the hard part is knowing which ones deserve to live. How to avoid the IKEA effect when judging work, and leverage it when building."
