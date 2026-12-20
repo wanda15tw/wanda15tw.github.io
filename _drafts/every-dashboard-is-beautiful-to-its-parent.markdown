@@ -66,12 +66,12 @@ Then I want to **have them answer one of their own questions with it while I wat
 
 Later, I shouldn't ask "Do you like it?", because people are polite and the answer is almost always yes. Instead I'll **ask: "When did you last use it, and what did you do next?"** "I love this dashboard" is a compliment. "I opened it Monday and called three accounts" is evidence.
 
-## Back to my view
+## Wrapping up
 
-That brings me back to the view my report wanted to retire, and to my question: him or me? Who was more biased turned out not to be the most useful question. I should be cautious of my own bias, and remember that other people have theirs too. But neither his opinion nor mine tells us whether the view is useful.
+The IKEA effect is in all of us. My manager anchored on the mock he built, I held on to the view I built, and my report may have let go of my view too easily because he didn't build it. None of us can get rid of the bias, but we can be cautious of our own and aware of everyone else's.
 
-For that, I need to put myself in the end users' shoes. They don't care who built which view. They have a decision to make, and they need something that helps them make it. If a view does that, we should keep it, and if it doesn't, we should let it go, even when it's mine.
+What helps me most is putting myself in the end users' shoes. They don't care who built which version. They have a decision to make, and they need something that helps them make it.
 
-And when something is worth keeping, I can use the IKEA effect to move it forward: let people shape it and feel that it's theirs, so that it gets used and really helps the end users make the right decisions.
+And the bias isn't all bad. When people help shape something, they care about it and use it. So I want to use the IKEA effect to move things forward, by bringing my manager, my team and the stakeholders into the building, so that what we build really helps the end users make the right decisions.
 
 We all think our own baby is the cutest. That's fine, as long as we remember to ask other people too.
